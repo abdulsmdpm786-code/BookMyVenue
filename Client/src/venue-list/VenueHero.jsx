@@ -9,7 +9,8 @@ export function VenueHero() {
 
       <div className="relative z-10 max-w-5xl mx-auto w-full transition-all duration-500 animate-fade-in-up "
         >
-        <span className="inline-flex items-center gap-1.5 bg-white border border-slate-200 rounded-full px-4 py-1.5 text-xs font-semibold text-ticket-orange mb-6 shadow-sm animate-fade-in-up-stagger delay-0">
+        <span className="inline-flex items-center gap-1.5 bg-white border border-slate-200 rounded-full px-2 py-1.5 
+        text-xs font-semibold text-ticket-orange mb-6 shadow-sm animate-fade-in-up-stagger delay-0">
           <Sparkles className="w-3.5 h-3.5 text-ticket-yellow" /> Over 1,200 curated workspaces and events venues
         </span>
         <h1 className="text-4xl md:text-7xl font-extrabold tracking-tight leading-none text-slate-900 animate-fade-in-up-stagger delay-75">

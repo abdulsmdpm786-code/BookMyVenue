@@ -56,7 +56,7 @@ function App() {
                 }}
               />
             </div>
-            <span className="text-white text-xl md:text-2xl font-bold tracking-tight">
+            <span className="text-white text-lg md:text-2xl  font-bold tracking-tight">
               Book My Venue
             </span>
           </div>

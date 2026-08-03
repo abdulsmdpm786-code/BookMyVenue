@@ -6,7 +6,7 @@ import useAuth from "../Auth/useAuth";
 export function VenueNavbar() {
   const { user, logout, hasRole } = useAuth();
   return (
-    <div className="w-full relative z-30 px-6 md:px-12 pt-6 animate-fade-in">
+    <div className="w-full relative z-30 px-4 md:px-12 pt-6 animate-fade-in">
       <nav className="flex items-center justify-between px-6 py-4 bg-[#F7F5EE]/90 backdrop-blur-md border border-slate-200 rounded-full shadow-sm max-w-5xl mx-auto transition-all duration-500 animate-fade-in-up">
         <Link to="/" className="flex items-center gap-3 cursor-pointer">
           <div className="w-10 h-10 bg-[#F7F5EE] rounded-xl flex items-center justify-center border border-slate-200 shadow-sm p-1">
@@ -21,7 +21,7 @@ export function VenueNavbar() {
               }}
             />
           </div>
-          <span className="text-slate-900 text-xl md:text-2xl font-bold tracking-tight">
+          <span className="text-slate-900 text-lg md:text-2xl font-bold tracking-tight">
             Book My Venue
           </span>
         </Link>
