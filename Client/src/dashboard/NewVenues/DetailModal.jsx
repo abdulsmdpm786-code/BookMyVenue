@@ -249,6 +249,7 @@ function DetailModal({
             </div>
           )}
 
+
           {isAdmin ? (
             <div className="flex gap-3">
               <button className="flex items-center justify-center gap-2 rounded-xl border border-red-200 bg-red-50 px-2
