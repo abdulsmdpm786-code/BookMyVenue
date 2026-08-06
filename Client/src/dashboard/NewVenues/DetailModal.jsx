@@ -50,10 +50,10 @@ function DetailModal({
   }, []);
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm animate-fade-in-up">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm animate-fade-in-up p-4">
       <div
         className="relative flex w-full max-w-4xl flex-col overflow-hidden rounded-[24px] bg-[#fdfdfc] shadow-2xl
-       max-h-[90vh] animate-fade-in-up"
+       max-h-[90vh] animate-fade-in-up "
       >
         <button
           onClick={onClose}
@@ -249,15 +249,21 @@ function DetailModal({
             </div>
           )}
 
+
           {isAdmin ? (
             <div className="flex gap-3">
-              <button className="flex items-center justify-center gap-2 rounded-xl border border-red-200 bg-red-50 px-6 py-2.5 text-sm font-bold text-red-700 transition-all hover:bg-red-100 focus:ring-2 focus:ring-red-200 focus:outline-none">
+              <button className="flex items-center justify-center gap-2 rounded-xl border border-red-200 bg-red-50 px-2
+              md:px-6 md:py-2.5 text-sm font-bold text-red-700 transition-all hover:bg-red-100 focus:ring-2 focus:ring-red-200
+               focus:outline-none">
                 <XCircle className="h-4 w-4" />
                 Reject
               </button>
               <button
                 onClick={() => deleteVenue(venue._id)}
-                className="flex items-center justify-center gap-2 rounded-xl bg-[#1a1f2c] px-8 py-2.5 text-sm font-bold text-white transition-all hover:bg-black focus:ring-2 focus:ring-gray-800 focus:ring-offset-2 focus:outline-none"
+                className="flex items-center justify-center gap-2 rounded-xl bg-[#1a1f2c] px-2 md:px-8 py-1 md:py-2.5 text-sm
+                 font-bold
+                 text-white transition-all hover:bg-black focus:ring-2 focus:ring-gray-800 focus:ring-offset-2
+                  focus:outline-none"
               >
                 <Check className="h-4 w-4" />
                 Approve Venue
